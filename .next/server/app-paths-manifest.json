@@ -1,0 +1,5 @@
+{
+  "/api/nonce/route": "app/api/nonce/route.js",
+  "/api/verify/route": "app/api/verify/route.js",
+  "/page": "app/page.js"
+}
